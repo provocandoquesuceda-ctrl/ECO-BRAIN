@@ -17,8 +17,8 @@
     "note": "This is the initial historical capture. The prior published result was the 2026-11-28 run and was not attributed to this run."
   },
   "result": {
-    "status": "evidence_capture_committed_ci_pending",
-    "claim": "Today's native Daily Verification run is identified and its initial evidence is being persisted. Platform terminal completion and post-commit CI are not yet claimed."
+    "status": "post_commit_ci_success_platform_run_not_terminal",
+    "claim": "The initial evidence commit passed GitHub Actions CI (22 tests). The native platform run was still in_progress at the latest read-only recheck; its terminal completion is not claimed."
   },
   "scope": {
     "main_modified": false,
@@ -41,5 +41,19 @@
     "last_ci_test_result": "22 passed in 0.07s",
     "last_ci_artifacts": 0,
     "note": "Prior branch head and latest CI were verified from the 2026-11-29 Daily Sprint audit comment and GitHub job/artifact/status tools. Current record's post-commit CI will be added after it completes."
+  },
+  "evidence_commit": "4969256cd515b78622037169b8b35eb1c97edf3b",
+  "ci_validation": {
+    "run_id": 46269788795,
+    "run_number": 171,
+    "job_id": 141367878884,
+    "commit": "4969256cd515b78622037169b8b35eb1c97edf3b",
+    "status": "completed",
+    "conclusion": "success",
+    "command": "PYTHONPATH=. pytest -q",
+    "python": "3.13",
+    "tests": "22 passed in 0.12s",
+    "artifacts": 0,
+    "url": "https://github.com/provocandoquesuceda-ctrl/ECO-BRAIN/actions/runs/46269788795"
   }
 }
