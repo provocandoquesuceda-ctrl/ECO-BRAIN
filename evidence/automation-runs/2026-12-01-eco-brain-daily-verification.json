@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-01",
+  "automation_name": "ECO-BRAIN Daily Sprint",
+  "daily_sprint_automation_id": "6a9eb572391c81918b1213ce2c8add7a",
+  "daily_sprint_run_id": "ef3ffd3e-15d4-8322-a545-6e543b53537f",
+  "daily_sprint_recorded_status_at_audit": "in_progress",
+  "daily_sprint_started_at": "2026-12-01T13:30:59.062632Z",
+  "verification_target": "ECO-BRAIN Daily Verification",
+  "verification_automation_id": "6a9eb5753ed08191819558c94fab138a",
+  "trace_id": "TRC-ECO-BRAIN-SPRINT-20261201T133059Z",
+  "trace_origin": "Audit-generated from exact Daily Sprint started_at; not a native ECO-BRAIN trace ID.",
+  "timestamp": "2026-12-01T13:31:00Z",
+  "capacity_verified": "Repository-side ECO-BRAIN Daily Verification audit: current PR metadata, persisted evidence record, and associated GitHub Actions CI were read independently.",
+  "observed_main_commit": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+  "observed_pr_head": "ef3ed620df6f8d9d6252e6f3e7409e70de30c45b",
+  "native_platform_observation": {
+    "status": "not_observable_in_available_connected_tools",
+    "run_id": null,
+    "completed_at": null,
+    "note": "The connected automation lookup exposes the ChatGPT Daily Verification automation history, not the native ECO-BRAIN platform run. No native run ID or terminal status is inferred for 2026-12-01."
+  },
+  "github_ci_observation": {
+    "workflow": "ECO-BRAIN Verification",
+    "run_number": 173,
+    "run_id": 46425868931,
+    "job_id": 141872528708,
+    "commit": "ef3ed620df6f8d9d6252e6f3e7409e70de30c45b",
+    "status": "completed",
+    "conclusion": "success",
+    "command": "PYTHONPATH=. pytest -q",
+    "test_result": "22 passed in 0.12s",
+    "artifacts": 0,
+    "artifact_note": "Workflow has no artifact-upload step."
+  },
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "result": {
+    "status": "repository_audit_verified_native_platform_execution_unavailable",
+    "claim": "GitHub evidence and CI were independently checked. Native ECO-BRAIN Daily Verification for 2026-12-01 is not demonstrated because the platform run ID/status is not available through the connected tools."
+  },
+  "scope": {
+    "main_modified": false,
+    "merged": false,
+    "architecture_changed": false,
+    "workflow_changed": false,
+    "eco_continuity_001_modified": false,
+    "eco_cel_touched": false,
+    "eco_ship_touched": false,
+    "other_automations_modified": false,
+    "automation_schedule_changed": false
+  }
+}
