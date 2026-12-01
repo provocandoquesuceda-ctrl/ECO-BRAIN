@@ -72,6 +72,18 @@
       "conclusion": "success",
       "tests": "22 passed in 0.12s"
     },
-    "post_commit_ci": "pending"
+    "post_commit_ci": {
+      "run_id": 46659505523,
+      "run_number": 175,
+      "job_id": 142684902112,
+      "validated_commit": "be2c0bfcef3907d05bdf79dd68861f31c89f830f",
+      "status": "completed",
+      "conclusion": "success",
+      "command": "PYTHONPATH=. pytest -q",
+      "tests": "22 passed in 0.08s",
+      "artifacts": 0,
+      "url": "https://github.com/provocandoquesuceda-ctrl/ECO-BRAIN/actions/runs/46659505523"
+    },
+    "final_commit_ci": "pending"
   }
 }
