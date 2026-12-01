@@ -48,5 +48,30 @@
     "eco_ship_touched": false,
     "other_automations_modified": false,
     "automation_schedule_changed": false
+  },
+  "daily_verification_audit": {
+    "automation_id": "6a9eb5753ed08191819558c94fab138a",
+    "automation_run_id": "8217e15b-366c-832a-b18f-00b138083325",
+    "recorded_status_at_capture": "in_progress",
+    "started_at": "2026-12-01T13:42:48.521799Z",
+    "trace_id": "TRC-ECO-BRAIN-DV-20261201T134248Z",
+    "timestamp": "2026-12-01T13:42:48.521799Z",
+    "trace_origin": "Audit-generated from the exact scheduled task started_at; not a native ECO-BRAIN platform trace.",
+    "capacity_verified": "Independent repository-side Daily Verification audit and persistence of the current task run reference. Native ECO-BRAIN platform execution remains unavailable through connected sources.",
+    "observed_commit": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+    "observed_pr_head": "ef3ed620df6f8d9d6252e6f3e7409e70de30c45b",
+    "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+    "native_platform_run_id": null,
+    "native_platform_status": "not_observable_in_available_connected_tools",
+    "native_platform_completed_at": null,
+    "result": "partial_repository_audit_native_platform_execution_unavailable",
+    "previous_ci_verified": {
+      "run_id": 46425868931,
+      "run_number": 173,
+      "job_id": 141872528708,
+      "conclusion": "success",
+      "tests": "22 passed in 0.12s"
+    },
+    "post_commit_ci": "pending"
   }
 }
