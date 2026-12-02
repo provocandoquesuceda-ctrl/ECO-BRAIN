@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-02",
+  "automation_name": "ECO-BRAIN Daily Verification",
+  "automation_id": "6a9eb5753ed08191819558c94fab138a",
+  "automation_run_id": "d2d66e9e-2ec4-8330-bf76-1d48e7d7ec6e",
+  "automation_run_source": "Connected ChatGPT scheduled task history; not ECO-BRAIN's native platform execution",
+  "recorded_status_at_capture": "in_progress",
+  "scheduled_for": "2026-12-02T13:00:37Z",
+  "started_at": "2026-12-02T13:44:54.923965Z",
+  "completed_at_at_capture": null,
+  "trace_id": "TRC-ECO-BRAIN-DV-20261202T134454Z",
+  "trace_origin": "Audit-generated from the exact connected automation started_at; not a native ECO-BRAIN trace ID.",
+  "timestamp": "2026-12-02T13:44:54.923965Z",
+  "capacity_verified": "Independent repository-side ECO-BRAIN Daily Verification audit: main commit, PR #16 state and head, latest Actions run/job steps, result and artifacts were inspected.",
+  "observed_commit": "9055773dedfcc37450635e1f827f324da7d4ba53",
+  "observed_main_commit": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+  "observed_pr_head": "9055773dedfcc37450635e1f827f324da7d4ba53",
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "native_platform_observation": {
+    "status": "not_observable_in_available_connected_tools",
+    "run_id": null,
+    "completed_at": null,
+    "note": "The connected automation source exposes this ChatGPT task run but not ECO-BRAIN's native Daily Verification execution record. No native platform run ID or terminal state is inferred."
+  },
+  "github_ci_observation": {
+    "workflow": "ECO-BRAIN Verification",
+    "run_number": 178,
+    "run_id": 46887981328,
+    "job_id": 143484083945,
+    "commit": "9055773dedfcc37450635e1f827f324da7d4ba53",
+    "status": "completed",
+    "conclusion": "success",
+    "command": "PYTHONPATH=. pytest -q",
+    "test_result": "22 passed in 0.09s",
+    "artifacts": 0,
+    "artifact_note": "Workflow has no artifact-upload step."
+  },
+  "result": {
+    "status": "repository_audit_verified_native_platform_execution_unobservable",
+    "claim": "The current PR head and its post-commit CI were independently verified. The connected Daily Verification task run was captured as in_progress. Native ECO-BRAIN Daily Verification for 2026-12-02 is not demonstrated because its platform run ID and terminal status are not exposed."
+  },
+  "scope": {
+    "main_modified": false,
+    "merged": false,
+    "architecture_changed": false,
+    "workflow_changed": false,
+    "eco_continuity_001_modified": false,
+    "eco_cel_touched": false,
+    "eco_ship_touched": false,
+    "other_automations_modified": false,
+    "automation_schedule_changed": false
+  }
+}
