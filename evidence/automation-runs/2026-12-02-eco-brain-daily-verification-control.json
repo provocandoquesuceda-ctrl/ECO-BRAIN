@@ -52,6 +52,19 @@
     "automation_schedule_changed": false
   },
   "ci_post_commit": {
+    "run_number": 180,
+    "run_id": 46895407652,
+    "job_id": 143510319036,
+    "commit": "9e4a1839617ee3635eb87608ae292000f77f4a79",
+    "status": "completed",
+    "conclusion": "success",
+    "command": "PYTHONPATH=. pytest -q",
+    "test_result": "22 passed in 0.09s",
+    "completed_at": "2026-12-02T13:48:22Z",
+    "artifacts": 0,
+    "artifact_note": "Workflow has no artifact-upload step."
+  },
+  "ci_previous": {
     "run_number": 179,
     "run_id": 46895278887,
     "job_id": 143509866864,
@@ -62,5 +75,40 @@
     "completed_at": "2026-12-02T13:47:47Z",
     "artifacts": 0,
     "artifact_note": "Workflow has no artifact-upload step."
-  }
+  },
+  "evidence_chain": [
+    {
+      "step": "connected_automation_run",
+      "run_id": "d2d66e9e-2ec4-8330-bf76-1d48e7d7ec6e",
+      "status_at_capture": "in_progress"
+    },
+    {
+      "step": "trace",
+      "trace_id": "TRC-ECO-BRAIN-DV-20261202T134454Z"
+    },
+    {
+      "step": "evidence_commit",
+      "commit": "d3d91c4ea3a6f0b9a106a29efabebcb9ff08327f"
+    },
+    {
+      "step": "post_commit_ci",
+      "run_id": 46895278887,
+      "run_number": 179,
+      "conclusion": "success"
+    },
+    {
+      "step": "ci_metadata_commit",
+      "commit": "9e4a1839617ee3635eb87608ae292000f77f4a79"
+    },
+    {
+      "step": "post_metadata_ci",
+      "run_id": 46895407652,
+      "run_number": 180,
+      "conclusion": "success"
+    },
+    {
+      "step": "persistent_evidence",
+      "path": "evidence/automation-runs/2026-12-02-eco-brain-daily-verification-control.json"
+    }
+  ]
 }
