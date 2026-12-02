@@ -37,8 +37,8 @@
     "artifact_note": "Workflow has no artifact-upload step."
   },
   "result": {
-    "status": "repository_audit_verified_native_platform_execution_unobservable",
-    "claim": "The current PR head and its post-commit CI were independently verified. The connected Daily Verification task run was captured as in_progress. Native ECO-BRAIN Daily Verification for 2026-12-02 is not demonstrated because its platform run ID and terminal status are not exposed."
+    "status": "repository_audit_and_post_commit_ci_verified_native_platform_execution_unobservable",
+    "claim": "The independent repository audit was persisted. CI run 179 passed on the evidence commit. The native ECO-BRAIN platform Daily Verification run remains unobservable; this record captures the connected ChatGPT automation run separately."
   },
   "scope": {
     "main_modified": false,
@@ -50,5 +50,17 @@
     "eco_ship_touched": false,
     "other_automations_modified": false,
     "automation_schedule_changed": false
+  },
+  "ci_post_commit": {
+    "run_number": 179,
+    "run_id": 46895278887,
+    "job_id": 143509866864,
+    "commit": "d3d91c4ea3a6f0b9a106a29efabebcb9ff08327f",
+    "status": "completed",
+    "conclusion": "success",
+    "pytest_step_conclusion": "success",
+    "completed_at": "2026-12-02T13:47:47Z",
+    "artifacts": 0,
+    "artifact_note": "Workflow has no artifact-upload step."
   }
 }
