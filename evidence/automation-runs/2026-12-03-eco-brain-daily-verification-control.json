@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-03",
+  "capacity_verified": "ECO-BRAIN Daily Verification — repository-side independent evidence and CI validation",
+  "automation": {
+    "automation_id": "6a9eb5753ed08191819558c94fab138a",
+    "automation_run_id": "c6d58143-311c-8322-ae10-a532d05e5595",
+    "execution_scope": "ChatGPT scheduled audit task; not an ECO-BRAIN native runtime execution",
+    "recorded_status_at_capture": "in_progress",
+    "started_at": "2026-12-03T13:23:23.510567Z",
+    "completed_at_at_capture": null
+  },
+  "trace": {
+    "trace_id": "TRC-ECO-BRAIN-DV-20261203T132323Z",
+    "derivation": "Generated from the connected automation run started_at timestamp; not a native ECO-BRAIN trace"
+  },
+  "timestamp": "2026-12-03T13:23:23.510567Z",
+  "observed_commit": {
+    "sha": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+    "role": "previously recorded main baseline; current main HEAD was not independently resolved in this run"
+  },
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "repository_observations": {
+    "repository": "provocandoquesuceda-ctrl/ECO-BRAIN",
+    "status_file_last_verified": "2026-09-13",
+    "independent_daily_verification_native_run": "NOT_OBSERVED",
+    "previous_day_evidence_file": "evidence/automation-runs/2026-12-02-eco-brain-daily-verification-control.json",
+    "previous_day_evidence_commit": "a0729eb3c05f6e84b7779ba73f8313deb079cc4a",
+    "previous_day_final_ci_run": 46895620491,
+    "previous_day_final_ci_conclusion": "success",
+    "previous_day_final_ci_job": 143511085092,
+    "previous_day_final_ci_artifacts": 0,
+    "previous_day_pr_reviews": 0,
+    "previous_day_pr_review_threads": 0
+  },
+  "result": {
+    "repository_evidence": "RECORDED",
+    "prior_final_commit_ci": "SUCCESS",
+    "native_eco_brain_daily_verification": "NOT_VERIFIED",
+    "reason": "Connected automation history exposes the ChatGPT audit run, not the native ECO-BRAIN runtime execution registry. GitHub CI validates repository contents, not native scheduler execution.",
+    "next_verifiable_step": "Obtain read-only access to the ECO-BRAIN native execution registry and retrieve its run_id, recorded_status and completed_at for 2026-12-03."
+  },
+  "scope_guard": {
+    "main_modified": false,
+    "merge_performed": false,
+    "architecture_changed": false,
+    "functional_code_changed": false,
+    "tests_or_workflows_changed": false,
+    "eco_continuity_001_touched": false,
+    "eco_cel_touched": false,
+    "eco_ship_touched": false,
+    "other_automations_touched": false
+  }
+}
