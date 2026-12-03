@@ -10,6 +10,13 @@
     "started_at": "2026-12-03T13:23:23.510567Z",
     "completed_at_at_capture": null
   },
+  "final_platform_recheck": {
+    "source": "Connected ChatGPT automation history",
+    "run_id": "c6d58143-311c-8322-ae10-a532d05e5595",
+    "recorded_status": "completed",
+    "completed_at": "2026-12-03T13:24:20.082804Z",
+    "scope_note": "This reconciles the ChatGPT scheduled audit task only; it is not a native ECO-BRAIN runtime execution."
+  },
   "trace": {
     "trace_id": "TRC-ECO-BRAIN-DV-20261203T132323Z",
     "derivation": "Generated from the connected automation run started_at timestamp; not a native ECO-BRAIN trace"
@@ -17,7 +24,7 @@
   "timestamp": "2026-12-03T13:23:23.510567Z",
   "observed_commit": {
     "sha": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
-    "role": "previously recorded main baseline; current main HEAD was not independently resolved in this run"
+    "role": "Previously recorded main baseline; current main HEAD was not independently resolved in this run."
   },
   "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
   "repository_observations": {
@@ -33,11 +40,26 @@
     "previous_day_pr_reviews": 0,
     "previous_day_pr_review_threads": 0
   },
+  "github_ci_observation": {
+    "workflow": "ECO-BRAIN Verification",
+    "run_number": 182,
+    "run_id": 47115286184,
+    "job_id": 144284509854,
+    "status": "completed",
+    "conclusion": "success",
+    "trigger": "pull_request",
+    "tested_head_commit": "e1b2809482e596c355a6901f654518b9747d4f65",
+    "checked_out_merge_commit": "4da8abe64dcb088fc1924966d409f2caea6ef51d",
+    "command": "PYTHONPATH=. pytest -q",
+    "test_result": "22 passed in 0.09s",
+    "artifacts": 0,
+    "artifact_note": "The existing workflow has no artifact-upload step."
+  },
   "result": {
     "repository_evidence": "RECORDED",
-    "prior_final_commit_ci": "SUCCESS",
+    "pr_ci_for_evidence_commit": "SUCCESS",
     "native_eco_brain_daily_verification": "NOT_VERIFIED",
-    "reason": "Connected automation history exposes the ChatGPT audit run, not the native ECO-BRAIN runtime execution registry. GitHub CI validates repository contents, not native scheduler execution.",
+    "reason": "Connected automation history exposes the ChatGPT audit run, not the native ECO-BRAIN runtime execution registry. GitHub CI validates the PR code/evidence merge ref, not native scheduler execution.",
     "next_verifiable_step": "Obtain read-only access to the ECO-BRAIN native execution registry and retrieve its run_id, recorded_status and completed_at for 2026-12-03."
   },
   "scope_guard": {
