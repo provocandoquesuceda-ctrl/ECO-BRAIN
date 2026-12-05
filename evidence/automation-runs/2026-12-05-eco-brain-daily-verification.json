@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-05",
+  "capacity_verified": "ECO-BRAIN Daily Verification — scheduled run identity capture, independent GitHub repository observation and persistent evidence registration; terminal completion not yet verified",
+  "automation": {
+    "automation_id": "6a9eb5753ed08191819558c94fab138a",
+    "automation_run_id": "6ed4bd07-d3b8-832e-933f-f8046029591e",
+    "execution_scope": "Scheduled ECO-BRAIN Daily Verification task run; current run metadata returned by the automation registry",
+    "scheduled_for": "2026-12-05T13:00:37Z",
+    "started_at": "2026-12-05T13:44:12.743514Z",
+    "recorded_status_at_capture": "in_progress",
+    "completed_at_at_capture": null
+  },
+  "trace": {
+    "trace_id": "TRC-ECO-BRAIN-DV-20261205T134412Z",
+    "derivation": "Audit-generated from the exact recorded started_at timestamp; not a separately issued native trace identifier"
+  },
+  "timestamp": "2026-12-05T13:44:12.743514Z",
+  "observed_commit": {
+    "sha": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+    "role": "Previously recorded main baseline / PR #16 base; current STATUS.md confirms the baseline but has LAST VERIFIED 2026-09-13, so current main HEAD was not independently resolved in this inspection"
+  },
+  "repository_observations": {
+    "repository": "provocandoquesuceda-ctrl/ECO-BRAIN",
+    "default_branch": "main",
+    "status_file_last_verified": "2026-09-13",
+    "pr_number": 16,
+    "pr_state": "open",
+    "pr_draft": true,
+    "pr_merged": false,
+    "pr_head_last_confirmed": "86484ce508ae14050122f560d3afb5918bb53e6c",
+    "pr_human_reviews_last_reported": 0,
+    "pr_review_threads_last_reported": 0,
+    "native_daily_verification_run": "CURRENT_SCHEDULED_RUN_CAPTURED"
+  },
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "github_ci_observation": {
+    "prior_run_number": 185,
+    "prior_run_id": 47343552518,
+    "prior_job_id": 145077279184,
+    "prior_status": "completed",
+    "prior_conclusion": "success",
+    "prior_test_result": "22 passed in 0.13s",
+    "prior_artifacts": 0,
+    "prior_commit_validation": "NOT_VALIDATED_FOR_FINAL_COMMIT_86484CE",
+    "current_evidence_commit_ci": "PENDING"
+  },
+  "result": {
+    "repository_audit": "EXECUTED",
+    "evidence_record": "TO_BE_VALIDATED_BY_POST_COMMIT_CI",
+    "scheduled_run_capture": "IN_PROGRESS_AT_CAPTURE",
+    "native_run_terminal_completion": "NOT_YET_VERIFIED",
+    "reason": "The automation registry identifies this scheduled task run, but its recorded status is in_progress and completed_at is null at capture. GitHub Actions run 185 predates commit 86484ce and does not validate that final commit.",
+    "next_verifiable_step": "Recheck this same automation_run_id for terminal recorded_status/completed_at and verify a GitHub Actions run whose tested merge ref includes the final evidence commit."
+  },
+  "scope_guard": {
+    "main_modified": false,
+    "merge_performed": false,
+    "architecture_changed": false,
+    "functional_code_changed": false,
+    "tests_or_workflows_changed": false,
+    "eco_continuity_001_touched": false,
+    "eco_cel_touched": false,
+    "eco_ship_touched": false,
+    "other_automations_touched": false
+  }
+}
