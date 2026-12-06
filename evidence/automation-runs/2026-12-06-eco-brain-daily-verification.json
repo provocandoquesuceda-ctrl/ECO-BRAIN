@@ -53,11 +53,14 @@
   },
   "result": {
     "repository_audit": "EXECUTED",
-    "evidence_record": "PENDING_COMMIT",
+    "evidence_record": "PERSISTED_AND_RECOVERED",
     "scheduled_audit_run": "IN_PROGRESS_AT_CAPTURE",
     "native_eco_brain_application_runtime_execution": "NOT_VERIFIED",
     "reason": "The connected automation registry confirms the scheduled ChatGPT audit run, not a distinct native ECO-BRAIN runtime execution registry.",
-    "next_verifiable_step": "Re-read this exact automation run for its terminal status and inspect GitHub Actions for CI triggered by the evidence commit."
+    "next_verifiable_step": "Re-read the same scheduled audit run for terminal status; preserve this capture and do not infer native ECO-BRAIN runtime execution.",
+    "evidence_commit": "7b7ea746312e6a3a12939b52fc57c6688aa1da41",
+    "evidence_commit_ci": "SUCCESS",
+    "ci_run_number": 188
   },
   "scope_guard": {
     "main_modified": false,
@@ -69,5 +72,20 @@
     "eco_cel_touched": false,
     "eco_ship_touched": false,
     "other_automations_touched": false
+  },
+  "github_ci_observation": {
+    "workflow": "ECO-BRAIN Verification",
+    "run_number": 188,
+    "run_id": 47655858371,
+    "job_id": 146101965407,
+    "status": "completed",
+    "conclusion": "success",
+    "trigger": "pull_request",
+    "tested_commit": "7b7ea746312e6a3a12939b52fc57c6688aa1da41",
+    "command": "PYTHONPATH=. pytest -q",
+    "pytest_step": "completed / success",
+    "all_steps": "completed / success",
+    "artifacts": 0,
+    "note": "The existing workflow has no artifact-upload step."
   }
 }
