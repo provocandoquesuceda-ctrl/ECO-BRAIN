@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "date": "2026-12-09",
-  "capacity_verified": "ECO-BRAIN Daily Verification — scheduled audit identity capture, independent GitHub inspection, prior CI reconciliation, and persistent evidence registration",
+  "capacity_verified": "ECO-BRAIN Daily Verification — scheduled audit identity capture, independent GitHub inspection, terminal reconciliation, and persistent evidence registration",
   "automation": {
     "automation_id": "6a9eb5753ed08191819558c94fab138a",
     "automation_run_id": "17826ea0-ac84-8332-be27-d1ea9c0b19ab",
@@ -9,7 +9,14 @@
     "scheduled_for": "2026-12-09T13:00:37Z",
     "started_at": "2026-12-09T13:25:38.753930Z",
     "recorded_status_at_capture": "in_progress",
-    "completed_at_at_capture": null
+    "completed_at_at_capture": null,
+    "final_platform_recheck": {
+      "checked_at": "2026-12-09T13:49:54Z",
+      "run_id": "17826ea0-ac84-8332-be27-d1ea9c0b19ab",
+      "recorded_status": "completed",
+      "completed_at": "2026-12-09T13:26:19.601172Z",
+      "identity_match": true
+    }
   },
   "trace": {
     "trace_id": "TRC-ECO-BRAIN-DV-20261209T132538Z",
@@ -23,12 +30,23 @@
   "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
   "result": {
     "repository_audit": "EXECUTED",
-    "evidence_record": "PERSISTED_PENDING_POST_COMMIT_CI",
-    "scheduled_audit_run": "IN_PROGRESS_AT_CAPTURE",
+    "evidence_record": "PERSISTED_AND_TERMINAL_STATUS_RECONCILED",
+    "scheduled_audit_run": "COMPLETED",
     "native_eco_brain_application_runtime_execution": "NOT_VERIFIED",
     "reason": "The connected automation registry confirms the scheduled ChatGPT audit run but does not expose a distinct native ECO-BRAIN application/runtime execution registry.",
     "prior_commit_ci": "The 2026-12-08 evidence commit 7d1a393c35dd191b7b4ef6409de4de74f7201ad9 is validated by GitHub Actions run 48074377028 (run #191), completed success; its test job completed successfully and produced no artifacts.",
-    "next_verifiable_step": "Re-read this exact audit run for terminal status and inspect GitHub Actions for the newly created evidence commit. Native runtime certification requires read-only access to ECO-BRAIN's own execution registry."
+    "current_commit_ci": {
+      "run_id": 48312254557,
+      "run_number": 192,
+      "job_id": 148332213628,
+      "result": "success",
+      "tested_merge_ref": "ca444e689d07146f0e89e60efdba83d8062b54e3",
+      "merge_ref_message": "Merge 985472b4e04dd660fc4eb75024e9f5c9b21b6321 into e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+      "test_command": "PYTHONPATH=. pytest -q",
+      "tests_passed": 22,
+      "artifacts": 0
+    },
+    "next_verifiable_step": "Validate this terminal-reconciled evidence update with its own post-commit GitHub Actions run. Native runtime certification requires read-only access to ECO-BRAIN's own execution registry."
   },
   "scope_guard": {
     "main_modified": false,
