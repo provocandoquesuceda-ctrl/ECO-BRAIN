@@ -23,8 +23,8 @@
   "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
   "result": {
     "repository_audit": "EXECUTED",
-    "evidence_record": "PERSISTED_PENDING_POST_COMMIT_CI",
-    "scheduled_audit_run": "IN_PROGRESS_AT_CAPTURE",
+    "evidence_record": "PERSISTED_AND_POST_COMMIT_CI_SUCCESS",
+    "scheduled_audit_run": "COMPLETED_ON_READ_ONLY_RECHECK",
     "native_eco_brain_application_runtime_execution": "NOT_VERIFIED",
     "last_confirmed_ci": {
       "date": "2026-12-10",
@@ -36,7 +36,18 @@
       "tested_merge_ref": "0103b5e41c6c65617142ef619dea6146b45d1d2b",
       "validated_evidence_commit": "28cb7cabc5e833052665c43e5923a1a191084bca"
     },
-    "current_evidence_ci": "PENDING_POST_COMMIT_VERIFICATION",
+    "current_evidence_ci": {
+      "run_id": 48795363002,
+      "run_number": 195,
+      "job_id": 150018961016,
+      "event": "pull_request",
+      "conclusion": "success",
+      "head_commit": "0a3b00e40b4029402f27d6f5fe9be991c876436e",
+      "tests_passed": 22,
+      "test_output": "22 passed in 0.12s",
+      "artifacts": 0,
+      "checkout_ref": "refs/remotes/pull/16/merge"
+    },
     "reason": "Connected automation registry exposes the scheduled ChatGPT audit run but no distinct native ECO-BRAIN runtime execution registry."
   },
   "scope_guard": {
@@ -49,5 +60,14 @@
     "eco_cel_touched": false,
     "eco_ship_touched": false,
     "other_automations_touched": false
+  },
+  "final_platform_recheck": {
+    "rechecked_at": "2026-12-11T13:49:31Z",
+    "automation_id": "6a9eb5753ed08191819558c94fab138a",
+    "automation_run_id": "b20af408-e644-832b-91d1-8a7941366498",
+    "recorded_status": "completed",
+    "started_at": "2026-12-11T13:45:45.384875Z",
+    "completed_at": "2026-12-11T13:46:47.305352Z",
+    "source": "read-only automation registry; same run ID as original capture"
   }
 }
