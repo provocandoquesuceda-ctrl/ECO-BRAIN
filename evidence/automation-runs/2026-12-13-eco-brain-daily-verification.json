@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-13",
+  "capacity_verified": "ECO-BRAIN Daily Verification — scheduled audit identity capture, independent GitHub state inspection, and persistent evidence registration",
+  "automation": {
+    "automation_id": "6a9eb5753ed08191819558c94fab138a",
+    "automation_run_id": "0a542e4b-157c-8323-afd8-10bdb2efe6d7",
+    "execution_scope": "Scheduled ChatGPT audit task; not a native ECO-BRAIN application/runtime execution",
+    "scheduled_for": "2026-12-13T13:00:37Z",
+    "started_at": "2026-12-13T13:03:05.485798Z",
+    "recorded_status_at_capture": "in_progress",
+    "completed_at_at_capture": null
+  },
+  "trace": {
+    "trace_id": "TRC-ECO-BRAIN-DV-20261213T130305Z",
+    "derivation": "Audit-generated from exact recorded started_at; not a native ECO-BRAIN trace identifier"
+  },
+  "timestamp": "2026-12-13T13:03:05.485798Z",
+  "observed_commit": {
+    "main": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+    "audit_branch_previous_record_commit": "90b68da1eb020a2c6755e07fade2e9afaf4be705"
+  },
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "result": {
+    "repository_audit": "EXECUTED",
+    "evidence_record": "PERSISTED_PENDING_POST_COMMIT_CI",
+    "scheduled_audit_run": "IN_PROGRESS_AT_CAPTURE",
+    "native_eco_brain_application_runtime_execution": "NOT_VERIFIED",
+    "previous_evidence_ci": {
+      "date": "2026-12-12",
+      "run_id": 48979349504,
+      "run_number": 197,
+      "event": "pull_request",
+      "result": "success",
+      "job_id": 150648152497,
+      "validated_evidence_commit": "90b68da1eb020a2c6755e07fade2e9afaf4be705",
+      "artifacts": 0
+    },
+    "current_evidence_ci": "PENDING_POST_COMMIT_VERIFICATION",
+    "reason": "Connected automation registry exposes scheduled ChatGPT audit runs but no distinct native ECO-BRAIN application/runtime execution registry."
+  },
+  "scope_guard": {
+    "main_modified": false,
+    "merge_performed": false,
+    "architecture_changed": false,
+    "functional_code_changed": false,
+    "tests_or_workflows_changed": false,
+    "eco_continuity_001_touched": false,
+    "eco_cel_touched": false,
+    "eco_ship_touched": false,
+    "other_automations_touched": false
+  }
+}
