@@ -1,43 +1,50 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "date": "2026-12-14",
-  "capacity_verified": "ECO-BRAIN Daily Verification — independent GitHub state inspection and persistent evidence registration",
+  "capacity_verified": "ECO-BRAIN Daily Verification — independent GitHub state inspection, scheduled audit-run reconciliation, persistent evidence registration, and post-commit CI validation",
   "automation": {
     "automation_id": "6a9eb5753ed08191819558c94fab138a",
-    "automation_run_id": null,
-    "execution_scope": "Scheduled audit execution in ChatGPT; this execution context did not expose a platform run identifier. This is not a native ECO-BRAIN application/runtime execution.",
-    "started_at": "2026-12-14T13:42:06Z",
-    "recorded_status_at_capture": "execution active; platform run metadata unavailable",
-    "completed_at_at_capture": null
+    "automation_run_id": "ffae49be-5e10-8329-8c8e-42205c224a8f",
+    "automation_run_status": "completed",
+    "scheduled_for": "2026-12-14T13:00:37Z",
+    "started_at": "2026-12-14T13:42:05.704076Z",
+    "completed_at": "2026-12-14T13:42:57.647603Z",
+    "execution_scope": "Scheduled audit execution in ChatGPT; this is not a native ECO-BRAIN application/runtime execution."
   },
   "trace": {
-    "trace_id": "TRC-ECO-BRAIN-DV-20261214T134206Z",
-    "derivation": "Audit-generated from the exact execution timestamp available in this run context; not a native ECO-BRAIN trace identifier."
+    "trace_id": "TRC-ECO-BRAIN-DV-20261214T134205Z",
+    "derivation": "Audit-generated from the exact platform started_at timestamp; not a native ECO-BRAIN trace identifier."
   },
-  "timestamp": "2026-12-14T13:42:06Z",
+  "timestamp": "2026-12-14T13:42:05.704076Z",
   "observed_commit": {
     "main": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
-    "audit_branch_previous_head": "0e25d9356bed0cb7640b31078d0fee912dea0ed5"
+    "audit_branch_before_evidence": "0e25d9356bed0cb7640b31078d0fee912dea0ed5",
+    "evidence_commit": "890bc53d0564aa578ac60cdbc9875650c90f232e"
   },
   "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
   "result": {
     "repository_audit": "EXECUTED",
-    "evidence_record": "PERSISTED_PENDING_FINAL_POST_COMMIT_CI",
-    "previous_evidence_ci": {
-      "date": "2026-12-13",
-      "run_id": 49112969539,
-      "run_number": 198,
+    "scheduled_audit_run": "COMPLETED",
+    "evidence_record": "PERSISTED_AND_RECOVERED",
+    "post_commit_ci": {
+      "workflow": "ECO-BRAIN Verification",
+      "run_id": 49300061289,
+      "run_number": 200,
       "event": "pull_request",
-      "result": "success",
-      "job_id": 151076759890,
-      "validated_commit": "0e25d9356bed0cb7640b31078d0fee912dea0ed5",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "890bc53d0564aa578ac60cdbc9875650c90f232e",
+      "merge_ref": "a374f3d07227e26844f6c0800f8ffb23afed5a2d",
+      "job_id": 151689705603,
+      "job_name": "test",
       "test_command": "PYTHONPATH=. pytest -q",
-      "artifacts": 0
+      "test_result": "22 passed in 0.13s",
+      "all_job_steps": "completed_success",
+      "artifacts": [],
+      "url": "https://github.com/provocandoquesuceda-ctrl/ECO-BRAIN/actions/runs/49300061289"
     },
-    "current_evidence_ci": "PENDING_POST_COMMIT_VERIFICATION",
     "native_eco_brain_application_runtime_execution": "NOT_VERIFIED",
-    "reason": "GitHub Actions and repository state are accessible. The connected tools in this run do not expose the native ECO-BRAIN runtime execution registry or the platform automation run ID.",
-    "evidence_initial_commit": "5173fe9133ac782dc4a393469d7cc311f9d4cd2b"
+    "reason": "The connected tools expose the ChatGPT scheduled audit run and GitHub Actions, but not a native ECO-BRAIN application/runtime execution registry."
   },
   "scope_guard": {
     "main_modified": false,
@@ -49,5 +56,6 @@
     "eco_cel_touched": false,
     "eco_ship_touched": false,
     "other_automations_touched": false
-  }
+  },
+  "reconciliation_note": "Run #200 validates evidence commit 890bc53... through the PR merge ref. This reconciliation updates the persisted record with the exact platform run ID, terminal timestamps, trace derivation, and CI result. The new reconciliation commit must receive its own post-commit CI; that result will be recorded in the PR audit comment."
 }
