@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-14",
+  "capacity_verified": "ECO-BRAIN Daily Verification — independent GitHub state inspection and persistent evidence registration",
+  "automation": {
+    "automation_id": "6a9eb5753ed08191819558c94fab138a",
+    "automation_run_id": null,
+    "execution_scope": "Scheduled audit execution in ChatGPT; this execution context did not expose a platform run identifier. This is not a native ECO-BRAIN application/runtime execution.",
+    "started_at": "2026-12-14T13:42:06Z",
+    "recorded_status_at_capture": "execution active; platform run metadata unavailable",
+    "completed_at_at_capture": null
+  },
+  "trace": {
+    "trace_id": "TRC-ECO-BRAIN-DV-20261214T134206Z",
+    "derivation": "Audit-generated from the exact execution timestamp available in this run context; not a native ECO-BRAIN trace identifier."
+  },
+  "timestamp": "2026-12-14T13:42:06Z",
+  "observed_commit": {
+    "main": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+    "audit_branch_previous_head": "0e25d9356bed0cb7640b31078d0fee912dea0ed5"
+  },
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "result": {
+    "repository_audit": "EXECUTED",
+    "evidence_record": "PENDING_PERSISTENCE",
+    "previous_evidence_ci": {
+      "date": "2026-12-13",
+      "run_id": 49112969539,
+      "run_number": 198,
+      "event": "pull_request",
+      "result": "success",
+      "job_id": 151076759890,
+      "validated_commit": "0e25d9356bed0cb7640b31078d0fee912dea0ed5",
+      "test_command": "PYTHONPATH=. pytest -q",
+      "artifacts": 0
+    },
+    "current_evidence_ci": "PENDING_POST_COMMIT_VERIFICATION",
+    "native_eco_brain_application_runtime_execution": "NOT_VERIFIED",
+    "reason": "GitHub Actions and repository state are accessible. The connected tools in this run do not expose the native ECO-BRAIN runtime execution registry or the platform automation run ID."
+  },
+  "scope_guard": {
+    "main_modified": false,
+    "merge_performed": false,
+    "architecture_changed": false,
+    "functional_code_changed": false,
+    "tests_or_workflows_changed": false,
+    "eco_continuity_001_touched": false,
+    "eco_cel_touched": false,
+    "eco_ship_touched": false,
+    "other_automations_touched": false
+  }
+}
