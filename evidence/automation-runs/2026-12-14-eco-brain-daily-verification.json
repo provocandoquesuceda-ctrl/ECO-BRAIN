@@ -22,7 +22,7 @@
   "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
   "result": {
     "repository_audit": "EXECUTED",
-    "evidence_record": "PENDING_PERSISTENCE",
+    "evidence_record": "PERSISTED_PENDING_FINAL_POST_COMMIT_CI",
     "previous_evidence_ci": {
       "date": "2026-12-13",
       "run_id": 49112969539,
@@ -36,7 +36,8 @@
     },
     "current_evidence_ci": "PENDING_POST_COMMIT_VERIFICATION",
     "native_eco_brain_application_runtime_execution": "NOT_VERIFIED",
-    "reason": "GitHub Actions and repository state are accessible. The connected tools in this run do not expose the native ECO-BRAIN runtime execution registry or the platform automation run ID."
+    "reason": "GitHub Actions and repository state are accessible. The connected tools in this run do not expose the native ECO-BRAIN runtime execution registry or the platform automation run ID.",
+    "evidence_initial_commit": "5173fe9133ac782dc4a393469d7cc311f9d4cd2b"
   },
   "scope_guard": {
     "main_modified": false,
