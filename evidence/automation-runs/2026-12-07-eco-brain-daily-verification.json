@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-07",
+  "capacity_verified": "ECO-BRAIN Daily Verification — scheduled audit identity capture, independent GitHub repository and CI inspection, and persistent evidence registration",
+  "automation": {
+    "automation_id": "6a9eb5753ed08191819558c94fab138a",
+    "automation_run_id": "a17f217d-9ca4-8326-8e99-b63a88af3170",
+    "execution_scope": "Scheduled ChatGPT audit task; not a native ECO-BRAIN application/runtime execution",
+    "scheduled_for": "2026-12-07T13:00:37Z",
+    "started_at": "2026-12-07T13:43:58.599393Z",
+    "recorded_status_at_capture": "in_progress",
+    "completed_at_at_capture": null
+  },
+  "trace": {
+    "trace_id": "TRC-ECO-BRAIN-DV-20261207T134358Z",
+    "derivation": "Audit-generated from the exact recorded started_at; not a native ECO-BRAIN trace identifier"
+  },
+  "timestamp": "2026-12-07T13:43:58.599393Z",
+  "observed_commit": {
+    "sha": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+    "role": "main baseline recorded by the latest independently recovered evidence and STATUS.md snapshot; current main tip not re-resolved in this run"
+  },
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "result": {
+    "repository_audit": "EXECUTED",
+    "evidence_record": "PENDING_POST_COMMIT_CI",
+    "scheduled_audit_run": "IN_PROGRESS_AT_CAPTURE",
+    "native_eco_brain_application_runtime_execution": "NOT_VERIFIED",
+    "reason": "The connected automation registry confirms the scheduled ChatGPT audit task. It does not expose a distinct native ECO-BRAIN application/runtime execution registry.",
+    "next_verifiable_step": "Re-read this exact automation run for terminal status and verify GitHub Actions for the final evidence commit; obtain native runtime registry access if native ECO-BRAIN execution is to be certified."
+  },
+  "prior_ci_observation": {
+    "workflow": "ECO-BRAIN Verification",
+    "run_number": 189,
+    "run_id": 47655916699,
+    "job_id": 146102150140,
+    "status": "completed",
+    "conclusion": "success",
+    "checked_out_merge_commit": "24763e6f65fb4b6f5bf32dce7ab5766f6dd3ecfe",
+    "command": "PYTHONPATH=. pytest -q",
+    "test_result": "22 passed in 0.14s",
+    "artifacts": 0,
+    "note": "Run 189 validated the 2026-12-06 final evidence commit d1be444; it is prior CI, not validation of the 2026-12-07 evidence."
+  },
+  "scope_guard": {
+    "main_modified": false,
+    "merge_performed": false,
+    "architecture_changed": false,
+    "functional_code_changed": false,
+    "tests_or_workflows_changed": false,
+    "eco_continuity_001_touched": false,
+    "eco_cel_touched": false,
+    "eco_ship_touched": false,
+    "other_automations_touched": false
+  }
+}
