@@ -29,7 +29,7 @@
     "merge_commit": "58484d43649b2d235b8a8fed87a51163f9f08fa4",
     "url": "https://github.com/provocandoquesuceda-ctrl/ECO-BRAIN/actions/runs/51349265725"
   },
-  "result": "PR16_OPEN_DRAFT_UNMERGED; MAIN_BASE_COMMIT_UNCHANGED; PRIOR_EVIDENCE_COMMIT_2F0DA3C_CI_209_COMPLETED_SUCCESS; PYTEST_22_PASSED_IN_0.08S; ALL_JOB_STEPS_SUCCESS; ARTIFACTS_NONE; CURRENT_PLATFORM_AUDIT_RUN_IN_PROGRESS_AT_CAPTURE; NATIVE_ECO_BRAIN_RUNTIME_NOT_VERIFIED",
+  "result": "PR16_OPEN_DRAFT_UNMERGED; MAIN_BASE_COMMIT_UNCHANGED; CURRENT_EVIDENCE_COMMIT_EBFC83E_CI_210_COMPLETED_SUCCESS; PYTEST_22_PASSED_IN_0.12S; ALL_JOB_STEPS_SUCCESS; ARTIFACTS_NONE; CURRENT_PLATFORM_AUDIT_RUN_IN_PROGRESS_AT_CAPTURE; NATIVE_ECO_BRAIN_RUNTIME_NOT_VERIFIED",
   "limitation": "Connected tools expose ChatGPT automation records and GitHub Actions but not the native ECO-BRAIN runtime execution registry. The current platform audit run was in_progress at capture; no terminal status is asserted.",
   "perimeter": {
     "main_modified": false,
@@ -40,5 +40,22 @@
     "architecture_changed": false,
     "workflow_changed": false,
     "pr_merged": false
-  }
+  },
+  "post_commit_ci": {
+    "workflow": "ECO-BRAIN Verification",
+    "workflow_run_id": 51592811392,
+    "run_number": 210,
+    "status": "completed",
+    "conclusion": "success",
+    "job_id": 159462077232,
+    "job_name": "test",
+    "test_command": "PYTHONPATH=. pytest -q",
+    "test_result": "22 passed in 0.12s",
+    "job_steps": "all completed_success",
+    "artifacts": [],
+    "validated_evidence_commit": "ebfc83eb597de9fb87fb3907edefcf9e58fb174b",
+    "merge_commit": "[PR merge ref validated by run #210]",
+    "url": "https://github.com/provocandoquesuceda-ctrl/ECO-BRAIN/actions/runs/51592811392"
+  },
+  "ci_chain_note": "CI #210 is the post-commit validation of this 2026-12-24 evidence record. This JSON reconciliation creates a new commit; the CI for that reconciliation commit must be checked separately."
 }
