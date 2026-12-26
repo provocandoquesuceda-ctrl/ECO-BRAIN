@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-19",
+  "automation_name": "ECO-BRAIN Daily Verification",
+  "automation_id": "6a9eb5753ed08191819558c94fab138a",
+  "automation_run_id": "25218a6e-e988-8333-80e0-043405d3ad43",
+  "automation_run_status_at_capture": "in_progress",
+  "scheduled_for": "2026-12-19T13:00:37Z",
+  "timestamp": "2026-12-19T13:51:56.163280Z",
+  "trace_id": "TRC-ECO-BRAIN-DV-20261219T135156Z",
+  "trace_id_origin": "Audit-generated from exact platform started_at; not a native ECO-BRAIN trace identifier.",
+  "capacidad_verificada": "Independent inspection of repository metadata, PR #16, previous daily evidence, post-commit GitHub Actions #204 including job steps and logs, artifact inventory, and persistence of this daily audit record. Native ECO-BRAIN runtime execution remains unverified.",
+  "commit_observado": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+  "evidence_branch_head_before_record": "4181d79cb43b0217e7b5b540b0a22705dd7c70ed",
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "result": "PR16_OPEN_DRAFT_UNMERGED; MAIN_UNCHANGED; PRIOR_EVIDENCE_CI_204_COMPLETED_SUCCESS; TEST_JOB_ALL_STEPS_SUCCESS; PYTEST_22_PASSED_IN_0.12S; ARTIFACTS_NONE; CURRENT_PLATFORM_AUDIT_RUN_IN_PROGRESS_AT_CAPTURE; NATIVE_ECO_BRAIN_RUNTIME_NOT_VERIFIED",
+  "ci_validation": {
+    "workflow_run_id": 50301824981,
+    "run_number": 204,
+    "status": "completed",
+    "conclusion": "success",
+    "job_id": 155157494038,
+    "job_name": "test",
+    "steps": "all completed_success",
+    "test_command": "PYTHONPATH=. pytest -q",
+    "test_result": "22 passed in 0.12s",
+    "artifacts": [],
+    "validated_evidence_commit": "4181d79cb43b0217e7b5b540b0a22705dd7c70ed",
+    "merge_checkout_commit": "aeaed2dfdc0bf0390a820f55bf54e47b32ad071b",
+    "url": "https://github.com/provocandoquesuceda-ctrl/ECO-BRAIN/actions/runs/50301824981"
+  },
+  "repository_state": {
+    "default_branch": "main",
+    "observed_main_commit": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+    "pr_number": 16,
+    "pr_state": "open",
+    "pr_draft": true,
+    "pr_merged": false,
+    "audit_branch": "audit/daily-verification-20261107",
+    "audit_branch_head_before_record": "4181d79cb43b0217e7b5b540b0a22705dd7c70ed"
+  },
+  "limitation": "Connected tools expose ChatGPT automation records and GitHub Actions but not the native ECO-BRAIN runtime execution registry. The current platform audit run was in_progress at capture; no terminal status is asserted.",
+  "perimeter": {
+    "main_modified": false,
+    "eco_continuity_001_modified": false,
+    "eco_cel_modified": false,
+    "eco_ship_modified": false,
+    "other_automations_modified": false,
+    "architecture_changed": false,
+    "workflow_changed": false,
+    "pr_merged": false
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-29",
+  "automation_id": "6a9eb5753ed08191819558c94fab138a",
+  "automation_run_id": "be7dca92-455c-8333-8b6c-afb298ad701b",
+  "trace_id": "TRC-ECO-BRAIN-DV-20261129T135144Z",
+  "timestamp": "2026-11-29T13:51:44.808851Z",
+  "scheduled_for": "2026-11-29T13:00:37Z",
+  "capacity_verified": "ECO-BRAIN Daily Verification — identify the native platform run, capture an independent trace, observe main, persist this record, and validate it with post-commit CI.",
+  "observed_commit": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "platform_observation": {
+    "recorded_status": "in_progress",
+    "completed_at": null,
+    "observation_source": "Automation platform read-only peek; last_run.id matches automation_run_id",
+    "observed_at": "2026-11-29T13:51:44.808851Z",
+    "note": "This is the initial historical capture. The prior published result was the 2026-11-28 run and was not attributed to this run."
+  },
+  "result": {
+    "status": "post_commit_ci_success_platform_run_not_terminal",
+    "claim": "The initial evidence commit passed GitHub Actions CI (22 tests). The native platform run was still in_progress at the latest read-only recheck; its terminal completion is not claimed."
+  },
+  "scope": {
+    "main_modified": false,
+    "merged": false,
+    "architecture_changed": false,
+    "eco_continuity_001_modified": false,
+    "eco_cel_touched": false,
+    "eco_ship_touched": false,
+    "other_automations_modified": false
+  },
+  "prior_verified_state": {
+    "pr_number": 16,
+    "pr_state": "open",
+    "draft": true,
+    "merged": false,
+    "head_commit": "526a9c7fc5dbd54004d5553a7171a3de959c48eb",
+    "last_ci_run_id": 46151855997,
+    "last_ci_job_id": 141000003630,
+    "last_ci_conclusion": "success",
+    "last_ci_test_result": "22 passed in 0.07s",
+    "last_ci_artifacts": 0,
+    "note": "Prior branch head and latest CI were verified from the 2026-11-29 Daily Sprint audit comment and GitHub job/artifact/status tools. Current record's post-commit CI will be added after it completes."
+  },
+  "evidence_commit": "4969256cd515b78622037169b8b35eb1c97edf3b",
+  "ci_validation": {
+    "run_id": 46269788795,
+    "run_number": 171,
+    "job_id": 141367878884,
+    "commit": "4969256cd515b78622037169b8b35eb1c97edf3b",
+    "status": "completed",
+    "conclusion": "success",
+    "command": "PYTHONPATH=. pytest -q",
+    "python": "3.13",
+    "tests": "22 passed in 0.12s",
+    "artifacts": 0,
+    "url": "https://github.com/provocandoquesuceda-ctrl/ECO-BRAIN/actions/runs/46269788795"
+  }
+}
