@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-30",
+  "automation_name": "ECO-BRAIN Daily Verification",
+  "automation_id": "6a9eb5753ed08191819558c94fab138a",
+  "timestamp": "2026-12-30T13:05:34Z",
+  "trace_id": "TRC-ECO-BRAIN-DV-20261230T130534Z",
+  "trace_id_origin": "Audit-generated from the scheduled audit execution timestamp supplied to this run; not a native ECO-BRAIN trace identifier.",
+  "capacidad_verificada": "Independent read-only review of current main commit, repository README, open draft PR #16, prior evidence file, and prior post-commit GitHub Actions run #216 including job steps and artifact inventory. Native ECO-BRAIN runtime execution remains unverified.",
+  "commit_observado": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+  "observed_branch": "main",
+  "evidence_branch": "audit/daily-verification-20261107",
+  "previous_evidence_commit": "7da4eea6249ff26d88a6f29db58ea13d0c524c14",
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "prior_evidence_post_commit_ci": {
+    "workflow": "ECO-BRAIN Verification",
+    "workflow_run_id": 52534770916,
+    "run_number": 216,
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "head_commit": "7da4eea6249ff26d88a6f29db58ea13d0c524c14",
+    "job_id": 162537086119,
+    "job_name": "test",
+    "test_command": "PYTHONPATH=. pytest -q",
+    "test_result": "22 passed in 0.11s (as recorded in the prior audit evidence)",
+    "job_steps": "all completed_success",
+    "artifacts": [],
+    "workflow_url": "https://github.com/provocandoquesuceda-ctrl/ECO-BRAIN/actions/runs/52534770916",
+    "current_run_job_and_artifact_metadata_rechecked": true,
+    "logs_retrieved_in_this_run": false
+  },
+  "post_commit_ci_for_this_record": {
+    "status": "PENDING_NEW_COMMIT",
+    "note": "Inspect pull_request and push workflow runs for this exact evidence commit after creation; do not infer success."
+  },
+  "result": "MAIN_COMMIT_STABLE; PR_16_OPEN_DRAFT_UNMERGED; PRIOR_CI_216_SUCCESS_RECONFIRMED_FROM_GITHUB_METADATA; NEW_DAILY_EVIDENCE_RECORDED; NATIVE_ECO_BRAIN_RUNTIME_NOT_VERIFIED",
+  "limitation": "Connected tools expose ChatGPT automation metadata and GitHub Actions, but do not expose ECO-BRAIN's native runtime execution registry. The current scheduled run's native automation run identifier and a native ECO-BRAIN trace are not available in this execution context; no such identifiers are invented.",
+  "perimeter": {
+    "main_modified": false,
+    "eco_continuity_001_modified": false,
+    "eco_cel_modified": false,
+    "eco_ship_modified": false,
+    "other_automations_modified": false,
+    "architecture_changed": false,
+    "workflow_changed": false,
+    "pr_merged": false
+  }
+}
