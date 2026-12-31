@@ -37,9 +37,13 @@
   },
   "post_commit_ci_for_this_record": {
     "status": "PENDING_NEW_COMMIT",
-    "note": "Inspect pull_request and push workflow runs for the exact evidence commit after creation; do not infer success."
+    "checked_events": [
+      "pull_request",
+      "push"
+    ],
+    "note": "No workflow run was returned for the initial evidence commit 39c8e44c51f9f906510c9ca3d3d47379ddca469d. Recheck after this final metadata correction commit; do not infer success."
   },
-  "result": "MAIN_COMMIT_STABLE; PR_16_OPEN_DRAFT_UNMERGED; PLATFORM_RUN_OBSERVED_IN_PROGRESS_AT_CAPTURE; PRIOR_CI_217_SUCCESS_CONFIRMED_FROM_RUN_JOB_AND_LOGS; NEW_DAILY_EVIDENCE_TO_BE_PERSISTED; NATIVE_ECO_BRAIN_RUNTIME_NOT_VERIFIED",
+  "result": "MAIN_COMMIT_STABLE; PR_16_OPEN_DRAFT_UNMERGED; PLATFORM_RUN_OBSERVED_IN_PROGRESS_AT_CAPTURE; PRIOR_CI_217_SUCCESS_CONFIRMED_FROM_RUN_JOB_AND_LOGS; NEW_DAILY_EVIDENCE_PERSISTED_AND_READ_BACK; POST_COMMIT_CI_FOR_CURRENT_EVIDENCE_COMMIT_NOT_YET_OBSERVED; NATIVE_ECO_BRAIN_RUNTIME_NOT_VERIFIED",
   "limitation": "Connected tools expose the ChatGPT automation execution registry and GitHub Actions, but do not expose ECO-BRAIN's native runtime execution registry or a native ECO-BRAIN trace. The automation run ID recorded here belongs to ChatGPT's scheduled automation, not ECO-BRAIN.",
   "perimeter": {
     "main_modified": false,
