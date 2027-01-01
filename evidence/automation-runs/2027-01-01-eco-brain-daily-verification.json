@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "date": "2027-01-01",
+  "automation_name": "ECO-BRAIN Daily Verification",
+  "automation_id": "6a9eb5753ed08191819558c94fab138a",
+  "automation_run_id": "56899216-8c5c-8333-8177-3818e024cc5f",
+  "automation_run_status_at_capture": "in_progress",
+  "scheduled_for": "2027-01-01T13:00:37Z",
+  "started_at": "2027-01-01T13:23:56.875675Z",
+  "completed_at": null,
+  "timestamp": "2027-01-01T13:23:56.875675Z",
+  "trace_id": "TRC-ECO-BRAIN-DV-20270101T132356Z",
+  "trace_id_origin": "Audit-generated from the exact ChatGPT automation started_at; not a native ECO-BRAIN trace identifier.",
+  "capacidad_verificada": "Independent inspection of repository metadata, main README, PR #16, prior evidence and GitHub Actions. The Daily Verification evidence path is active; native ECO-BRAIN runtime execution remains unverified.",
+  "commit_observado": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+  "observed_branch": "main",
+  "evidence_branch": "audit/daily-verification-20261107",
+  "prior_evidence_commit": "2949e4226af1121a4b22781c60ce9a895f417662",
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "repository_state": {
+    "default_branch": "main",
+    "pr_number": 16,
+    "pr_state": "open",
+    "pr_draft": true,
+    "pr_merged": false,
+    "pr_mergeable": true,
+    "pr_head": "2949e4226af1121a4b22781c60ce9a895f417662",
+    "pr_base": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+    "readme_status": "v0.1 — Foundation initialized."
+  },
+  "prior_evidence_post_commit_ci": {
+    "workflow": "ECO-BRAIN Verification",
+    "workflow_run_id": 52974227347,
+    "run_number": 219,
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "head_commit": "2949e4226af1121a4b22781c60ce9a895f417662",
+    "job_id": 164017371334,
+    "job_name": "test",
+    "test_command": "PYTHONPATH=. pytest -q",
+    "test_result": "22 passed in 0.10s (confirmed in retrieved job logs)",
+    "job_steps": "all completed_success",
+    "artifacts": [],
+    "workflow_url": "https://github.com/provocandoquesuceda-ctrl/ECO-BRAIN/actions/runs/52974227347",
+    "logs_retrieved_in_this_run": true
+  },
+  "post_commit_ci_for_this_record": {
+    "status": "PENDING_NEW_COMMIT",
+    "checked_events": [
+      "pull_request",
+      "push"
+    ],
+    "note": "The CI #219 run validates the prior evidence commit 2949e4226af1121a4b22781c60ce9a895f417662. The CI for this new 2027-01-01 evidence commit must be queried after creation; no result is inferred."
+  },
+  "result": "PLATFORM_RUN_OBSERVED_IN_PROGRESS_AT_CAPTURE; PRIOR_EVIDENCE_COMMIT_CI_219_SUCCESS_CONFIRMED_FROM_RUN_JOB_AND_LOGS; NEW_DAILY_EVIDENCE_TO_BE_PERSISTED_AND_READ_BACK; POST_COMMIT_CI_FOR_CURRENT_RECORD_PENDING; NATIVE_ECO_BRAIN_RUNTIME_NOT_VERIFIED",
+  "limitation": "Connected tools expose the ChatGPT automation execution registry and GitHub Actions, but do not expose ECO-BRAIN's native runtime execution registry or a native ECO-BRAIN trace. The automation run ID recorded here belongs to ChatGPT's scheduled automation, not ECO-BRAIN.",
+  "perimeter": {
+    "main_modified": false,
+    "eco_continuity_001_modified": false,
+    "eco_cel_modified": false,
+    "eco_ship_modified": false,
+    "other_automations_modified": false,
+    "architecture_changed": false,
+    "workflow_changed": false,
+    "pr_merged": false
+  }
+}
