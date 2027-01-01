@@ -51,9 +51,9 @@
       "pull_request",
       "push"
     ],
-    "note": "The CI #219 run validates the prior evidence commit 2949e4226af1121a4b22781c60ce9a895f417662. The CI for this new 2027-01-01 evidence commit must be queried after creation; no result is inferred."
+    "note": "After committing and reading back this evidence file, repeated pull_request and push workflow queries for the evidence commit returned no workflow run and combined status was empty. This is pending/unobserved, not passed or failed."
   },
-  "result": "PLATFORM_RUN_OBSERVED_IN_PROGRESS_AT_CAPTURE; PRIOR_EVIDENCE_COMMIT_CI_219_SUCCESS_CONFIRMED_FROM_RUN_JOB_AND_LOGS; NEW_DAILY_EVIDENCE_TO_BE_PERSISTED_AND_READ_BACK; POST_COMMIT_CI_FOR_CURRENT_RECORD_PENDING; NATIVE_ECO_BRAIN_RUNTIME_NOT_VERIFIED",
+  "result": "PLATFORM_RUN_OBSERVED_IN_PROGRESS_AT_CAPTURE; EVIDENCE_COMMITTED_AND_READ_BACK_FROM_GITHUB; PRIOR_EVIDENCE_COMMIT_CI_219_SUCCESS_CONFIRMED_FROM_RUN_JOB_AND_LOGS; POST_COMMIT_CI_FOR_THIS_EVIDENCE_COMMIT_NOT_OBSERVED_AT_FINAL_RECHECK; NATIVE_ECO_BRAIN_RUNTIME_NOT_VERIFIED",
   "limitation": "Connected tools expose the ChatGPT automation execution registry and GitHub Actions, but do not expose ECO-BRAIN's native runtime execution registry or a native ECO-BRAIN trace. The automation run ID recorded here belongs to ChatGPT's scheduled automation, not ECO-BRAIN.",
   "perimeter": {
     "main_modified": false,
