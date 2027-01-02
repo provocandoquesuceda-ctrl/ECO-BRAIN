@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-04",
+  "capacity_verified": "ECO-BRAIN Daily Verification — independent repository observation, evidence persistence and CI verification of the evidence commit",
+  "automation": {
+    "automation_id": "6a9eb5753ed08191819558c94fab138a",
+    "automation_run_id": "059b04b5-2414-8328-8fae-74ddde2801a7",
+    "execution_scope": "ChatGPT scheduled audit task; not an ECO-BRAIN native runtime execution",
+    "recorded_status_at_capture": "in_progress",
+    "scheduled_for": "2026-12-04T13:00:37Z",
+    "started_at": "2026-12-04T13:23:05.873365Z",
+    "completed_at_at_capture": null
+  },
+  "trace": {
+    "trace_id": "TRC-ECO-BRAIN-DV-20261204T132305Z",
+    "derivation": "Derived from the exact connected ChatGPT automation started_at timestamp; not a native ECO-BRAIN trace ID"
+  },
+  "timestamp": "2026-12-04T13:23:05.873365Z",
+  "observed_commit": {
+    "sha": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+    "role": "PR #16 base_sha and observed main baseline"
+  },
+  "repository_observations": {
+    "repository": "provocandoquesuceda-ctrl/ECO-BRAIN",
+    "default_branch": "main",
+    "pr_number": 16,
+    "pr_state": "open",
+    "pr_draft": true,
+    "pr_merged": false,
+    "pr_head_before_evidence": "f92d340fec5d5492c46a2c9a35cbf7af97100043",
+    "pr_commits_before_evidence": 109,
+    "pr_changed_files_before_evidence": 29,
+    "pr_human_reviews": 0,
+    "pr_review_threads": 0,
+    "status_file_last_verified": "2026-09-13",
+    "native_eco_brain_daily_verification_run": "NOT_OBSERVED"
+  },
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "github_ci_observation": {
+    "workflow": "ECO-BRAIN Verification",
+    "run_number": 184,
+    "run_id": 47343422574,
+    "job_id": 145076832575,
+    "status": "completed",
+    "conclusion": "success",
+    "trigger": "pull_request",
+    "tested_head_commit": "9ef3773d29fbe832ea10770175de9bce59172ece",
+    "checked_out_merge_commit": "8ce0e7a1bc0f79b85e79d00aa02f56bf33c1d365",
+    "command": "PYTHONPATH=. pytest -q",
+    "test_result": "22 passed",
+    "artifacts": 0,
+    "artifact_note": "The existing workflow has no artifact-upload step."
+  },
+  "result": {
+    "repository_audit": "EXECUTED",
+    "evidence_record": "PERSISTED_AND_RECOVERED",
+    "evidence_commit": "9ef3773d29fbe832ea10770175de9bce59172ece",
+    "evidence_commit_ci": "SUCCESS",
+    "native_eco_brain_daily_verification": "NOT_VERIFIED",
+    "reason": "Connected automation history exposes this ChatGPT audit run, not the native ECO-BRAIN execution registry. GitHub Actions validates the PR merge ref, not native scheduler execution.",
+    "next_verifiable_step": "Read-only access to ECO-BRAIN's native execution registry to retrieve the 2026-12-04 native run_id, recorded_status and completed_at."
+  },
+  "scope_guard": {
+    "main_modified": false,
+    "merge_performed": false,
+    "architecture_changed": false,
+    "functional_code_changed": false,
+    "tests_or_workflows_changed": false,
+    "eco_continuity_001_touched": false,
+    "eco_cel_touched": false,
+    "eco_ship_touched": false,
+    "other_automations_touched": false
+  }
+}

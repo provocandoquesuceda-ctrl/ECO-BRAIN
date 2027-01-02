@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-30",
+  "automation_id": "6a9eb5753ed08191819558c94fab138a",
+  "trace_id": "TRC-ECO-BRAIN-DV-20261130T130909Z",
+  "timestamp": "2026-11-30T13:09:09Z",
+  "capacity_verified": "Repository-side Daily Verification audit: latest persisted evidence (2026-11-29) and post-commit CI chain were independently checked. Native ECO-BRAIN platform execution for 2026-11-30 was not observable through the connected tools at this audit.",
+  "observed_commit": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "trace_origin": "Audit-generated from the verification timestamp; not a native platform trace_id.",
+  "platform_observation": {
+    "status": "not_observable_in_available_connected_tools",
+    "run_id": null,
+    "completed_at": null,
+    "note": "GitHub repository and Actions data are accessible. The available automation lookup reports this ChatGPT verification task, not the native ECO-BRAIN platform run. No native run ID or terminal status is inferred."
+  },
+  "prior_verified_state": {
+    "evidence_date": "2026-11-29",
+    "evidence_path": "evidence/automation-runs/2026-11-29-eco-brain-daily-verification.json",
+    "evidence_commit": "a81fb64d4c25a43fc356d0cc37bdc49f295e45a3",
+    "ci_run_ids": [
+      46269788795,
+      46269838206
+    ],
+    "latest_ci_conclusion": "success",
+    "latest_ci_job_id": 141368038236,
+    "latest_ci_artifacts": 0
+  },
+  "result": {
+    "status": "partial_repository_audit_native_platform_run_unavailable",
+    "claim": "The existing repository evidence and latest GitHub CI were verified. Daily Verification for the native platform run on 2026-11-30 is not demonstrated because its run ID/status cannot be retrieved from the connected tools at this check."
+  },
+  "scope": {
+    "main_modified": false,
+    "merged": false,
+    "architecture_changed": false,
+    "eco_continuity_001_modified": false,
+    "eco_cel_touched": false,
+    "eco_ship_touched": false,
+    "other_automations_modified": false,
+    "automation_schedule_changed": false
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-06",
+  "capacity_verified": "ECO-BRAIN Daily Verification — scheduled audit identity capture, independent GitHub repository/CI inspection, and persistent evidence recording",
+  "automation": {
+    "automation_id": "6a9eb5753ed08191819558c94fab138a",
+    "automation_run_id": "95503225-fb80-8320-b389-41f77160df6e",
+    "execution_scope": "Scheduled ChatGPT audit task; not an ECO-BRAIN native application/runtime execution",
+    "scheduled_for": "2026-12-06T13:00:37Z",
+    "started_at": "2026-12-06T13:34:13.962599Z",
+    "recorded_status_at_capture": "in_progress",
+    "completed_at_at_capture": null
+  },
+  "trace": {
+    "trace_id": "TRC-ECO-BRAIN-DV-20261206T133413Z",
+    "derivation": "Audit-generated from exact recorded started_at; not a native ECO-BRAIN trace ID"
+  },
+  "timestamp": "2026-12-06T13:34:13.962599Z",
+  "observed_commit": {
+    "sha": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+    "role": "Current main branch tip independently read from GitHub"
+  },
+  "repository_observations": {
+    "repository": "provocandoquesuceda-ctrl/ECO-BRAIN",
+    "default_branch": "main",
+    "main_sha": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+    "pr_number": 16,
+    "pr_state": "open",
+    "pr_draft": true,
+    "pr_merged": false,
+    "pr_head_commit": "7247a0bf41978b220e691b745f0f0c491eb00033",
+    "pr_commits": 113,
+    "pr_changed_files": 31,
+    "pr_mergeable": true,
+    "pr_human_reviews": 0,
+    "pr_review_threads": 0
+  },
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "prior_ci_observation": {
+    "workflow": "ECO-BRAIN Verification",
+    "run_number": 187,
+    "run_id": 47527826789,
+    "job_id": 145698218295,
+    "status": "completed",
+    "conclusion": "success",
+    "trigger": "pull_request",
+    "tested_commit": "7247a0bf41978b220e691b745f0f0c491eb00033",
+    "command": "PYTHONPATH=. pytest -q",
+    "test_result": "22 passed",
+    "steps": "all completed successfully",
+    "artifacts": 0,
+    "note": "Validates the PR head containing the 2026-12-05 terminal reconciliation; this is prior CI, not CI for the 2026-12-06 evidence commit."
+  },
+  "result": {
+    "repository_audit": "EXECUTED",
+    "evidence_record": "PERSISTED_AND_RECOVERED",
+    "scheduled_audit_run": "IN_PROGRESS_AT_CAPTURE",
+    "native_eco_brain_application_runtime_execution": "NOT_VERIFIED",
+    "reason": "The connected automation registry confirms the scheduled ChatGPT audit run, not a distinct native ECO-BRAIN runtime execution registry.",
+    "next_verifiable_step": "Re-read the same scheduled audit run for terminal status; preserve this capture and do not infer native ECO-BRAIN runtime execution.",
+    "evidence_commit": "7b7ea746312e6a3a12939b52fc57c6688aa1da41",
+    "evidence_commit_ci": "SUCCESS",
+    "ci_run_number": 188
+  },
+  "scope_guard": {
+    "main_modified": false,
+    "merge_performed": false,
+    "architecture_changed": false,
+    "functional_code_changed": false,
+    "tests_or_workflows_changed": false,
+    "eco_continuity_001_touched": false,
+    "eco_cel_touched": false,
+    "eco_ship_touched": false,
+    "other_automations_touched": false
+  },
+  "github_ci_observation": {
+    "workflow": "ECO-BRAIN Verification",
+    "run_number": 188,
+    "run_id": 47655858371,
+    "job_id": 146101965407,
+    "status": "completed",
+    "conclusion": "success",
+    "trigger": "pull_request",
+    "tested_commit": "7b7ea746312e6a3a12939b52fc57c6688aa1da41",
+    "command": "PYTHONPATH=. pytest -q",
+    "pytest_step": "completed / success",
+    "all_steps": "completed / success",
+    "artifacts": 0,
+    "note": "The existing workflow has no artifact-upload step."
+  }
+}

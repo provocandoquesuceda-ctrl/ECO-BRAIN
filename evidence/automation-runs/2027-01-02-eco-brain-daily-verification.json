@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "date": "2027-01-02",
+  "automation_name": "ECO-BRAIN Daily Verification",
+  "automation_id": "6a9eb5753ed08191819558c94fab138a",
+  "automation_run_id": "84af6254-6f64-8325-b2a3-e7fa470d7f59",
+  "automation_run_status_at_capture": "in_progress",
+  "scheduled_for": "2027-01-02T13:00:37Z",
+  "started_at": "2027-01-02T13:24:38.602500Z",
+  "completed_at": null,
+  "timestamp": "2027-01-02T13:24:38.602500Z",
+  "trace_id": "TRC-ECO-BRAIN-DV-20270102T132438Z",
+  "trace_id_origin": "Audit-generated from the exact ChatGPT automation started_at; not a native ECO-BRAIN trace identifier.",
+  "capacidad_verificada": "Read-only inspection of the ChatGPT automation registry, GitHub README, prior evidence record and GitHub Actions. Current native ECO-BRAIN runtime execution remains unverified. Current main branch head SHA was not exposed by the available GitHub branch lookup; the last confirmed main SHA remains e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30 from the prior audit.",
+  "commit_observado": "e74f26368ff51893cc0fd13c2fe1f21ac6dc3d30",
+  "commit_observation_status": "LAST_CONFIRMED_ON_2027-01-01; NOT_RECONFIRMED_AS_CURRENT_HEAD_ON_2027-01-02",
+  "observed_branch": "main",
+  "evidence_branch": "audit/daily-verification-20261107",
+  "eco_cel_status": "NOT_REVALIDATED_IN_THIS_AUDIT",
+  "repository_readme_status": "v0.1 — Foundation initialized.",
+  "prior_evidence_ci": {
+    "workflow": "ECO-BRAIN Verification",
+    "workflow_run_id": 53144722659,
+    "run_number": 221,
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "head_commit": "36921d605b3aec25ed1b55c5ac4ee13ddab87bca",
+    "job_id": 164570190736,
+    "job_name": "test",
+    "test_command": "PYTHONPATH=. pytest -q",
+    "job_steps": "all returned completed/success",
+    "artifacts": [],
+    "workflow_url": "https://github.com/provocandoquesuceda-ctrl/ECO-BRAIN/actions/runs/53144722659"
+  },
+  "post_commit_ci_for_this_record": {
+    "status": "PENDING",
+    "note": "Must be queried after this evidence file is committed. No CI outcome is inferred."
+  },
+  "result": "CHATGPT_AUTOMATION_RUN_OBSERVED_IN_PROGRESS; DAILY_AUDIT_RECORD_CREATED; PRIOR_EVIDENCE_COMMIT_CI_221_SUCCESS_CONFIRMED_FROM_GITHUB_RUN_AND_JOB_METADATA; CURRENT_MAIN_HEAD_NOT_RECONFIRMED; NATIVE_ECO_BRAIN_RUNTIME_NOT_VERIFIED",
+  "limitation": "Connected tools expose the ChatGPT automation registry and GitHub Actions but do not expose ECO-BRAIN's native runtime execution registry, native MISSION_ID or native TRACE_ID. The recorded automation_run_id and generated trace_id belong to this external audit, not ECO-BRAIN.",
+  "perimeter": {
+    "main_modified": false,
+    "eco_continuity_001_modified": false,
+    "eco_cel_modified": false,
+    "eco_ship_modified": false,
+    "architecture_changed": false,
+    "workflow_changed": false,
+    "pr_merged": false
+  }
+}
